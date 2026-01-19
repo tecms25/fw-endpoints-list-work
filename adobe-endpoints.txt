@@ -25,7 +25,6 @@ swupdl.adobe.com
 oobe.adobe.com
 productrouter.adobe.com
 s3.amazonaws.com
-s3.amazonaws.com/tron-ffc-icons-prod/
 tron-prod-customized-user-packages.s3.amazonaws.com
 armmf.adobe.com
 ardownload.adobe.com
@@ -55,7 +54,7 @@ www-prod.adobesunbreak.com
 genuine.adobe.com
 prod.adobegenuine.com
 gocart-web-prod-*.elb.amazonaws.com
-http://armdl.adobe.com/
+armdl.adobe.com
 api-cna01.adobe-services.com
 supportanyware.adobe.io
 acc-learn.adobe.com
@@ -207,9 +206,8 @@ use.typekit.com
 utut-service.adobe.com
 v.ftcdn.net
 video-v1.ff.adobe.io
-wss://livecreate-*.adobe.io
-wss://presence-*.adobe.io
-wss://speech.platform.bing.com
+*.adobe.io
+speech.platform.bing.com
 xd-cdn.adobecces.com
 xd.adobe.com
 xdce.adobe.io
@@ -303,12 +301,12 @@ stocks-data-service.apple.com
 uds.adobe-identity.com
 video.tv.adobe.com
 weather-data.apple.com
-wss://prod.wam.adobe.com
+prod.wam.adobe.com
 braze-images.com
 sdk.iad-01.braze.com
 cpf-temp-repo-ue1-prod.s3.amazonaws.com
 *.adobesc.com
-acpprodva7apollo.blob.core.windows.net/acp-prod-va7-data*
+acpprodva7apollo.blob.core.windows.net
 acp-ss-*.adobe.io
 *.adobess.com
 cc-api-storage*.adobe.io
@@ -319,8 +317,8 @@ cdn.tt.omtrdc.net
 api.demandbase.com
 *.ftcdn.net
 *.behance.net
-cc-api-image.adobe.io/createagc
-cc-api-image-x.adobe.io/agctosvg
+cc-api-image.adobe.io
+cc-api-image-x.adobe.io
 *.astockcdn.net
 cc-api-assets.adobe.io
 api.behance.net
@@ -352,7 +350,7 @@ use.edgefonts.net
 adobetag.com
 ans.oobesas.adobe.com
 api.adobe.io
-adobeexchange.com/api
+adobeexchange.com
 *.licenses.adobe.com
 amazonaws.com
 adobe.io
@@ -361,7 +359,7 @@ cc-api-teamprojects.adobe.io
 cc-api-teamprojects-ue1.adobe.io
 cc-api-teamprojects-ew1.adobe.io
 cc-api-teamprojects-an1.adobe.io
-docs.aws.amazon.com/general/latest/gr/
+docs.aws.amazon.com
 rande.html#s3_region
 adobe-voice.adobe.io
 adobe-voice-va7.adobe.io
@@ -379,9 +377,8 @@ oz-prod-asset-aux.s3.us-west-2.amazonaws.com
 oz-prod-cr-params.s3.us-west-2.amazonaws.com
 directstorage.adbephotos.com
 oz-prod-versions.s3.us-west-2.amazonaws.com
-sensei.adobe.io/services/v2/predict
-image.adobe.io/sensei/mask
-image.adobe.io/utils/storage?num=2
+sensei.adobe.io
+image.adobe.io
 mds-cdn.infra.adobesensei.io
 senseimds.adobe.io
 Windows:
@@ -411,8 +408,7 @@ businesscatalyst.com
 digitalpublishing.acrobat.com
 color.adobe.com
 *.services.adobe.com
-lcs-entitlement.adobe.io/v1/user
-lcs-entitlement.adobe.io/v1/trial
+lcs-entitlement.adobe.io
 licensing.adobe.com
 store.adobe.com
 store2.adobe.com
@@ -420,7 +416,6 @@ store3.adobe.com
 photoshop.com
 podcast.adobe.com
 phonos-server.adobe.io
-wss://phonos-server.adobe.io
 phonos-recordings-production.s3-accelerate.amazonaws.com
 phonos-recordings-production.s3.amazonaws.com
 cdn.cookielaw.org
@@ -478,4 +473,4 @@ sharedcloud-production-us-east-1-data-asset.s3.amazonaws.com
 stock-vip-processed-prod-irl1.s3.eu-west-1.amazonaws.com
 thumbs-0.s3.amazonaws.com
 videos-0.s3-eu-central-1.amazonaws.com
-cc-ext-prod-pkgs.s3.amazonaws.com/Extensions/**
+cc-ext-prod-pkgs.s3.amazonaws.com
